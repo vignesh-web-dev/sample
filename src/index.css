@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@theme {
+  --font-sora: Sora, "sans-serif";
+}
+
+/* Gradient TO */
+.to-\[\#5E72EB\] {
+  --tw-gradient-to: #5e72eb;
+  --tw-gradient-stops: var(
+    --tw-gradient-via-stops,
+    var(--tw-gradient-position),
+    var(--tw-gradient-from) var(--tw-gradient-from-position),
+    var(--tw-gradient-via) var(--tw-gradient-via-position),
+    var(--tw-gradient-to) var(--tw-gradient-to-position)
+  );
+}
+
+/* Gradient VIA */
+.via-\[\#E870AB\] {
+  --tw-gradient-via: #e870ab;
+  --tw-gradient-via-stops: var(--tw-gradient-position),
+    var(--tw-gradient-from) var(--tw-gradient-from-position),
+    var(--tw-gradient-via) var(--tw-gradient-via-position),
+    var(--tw-gradient-to) var(--tw-gradient-to-position);
+}
+
+/* Gradient FROM */
+.from-\[\#AB5799\] {
+  --tw-gradient-from: #ab5799;
+  --tw-gradient-stops: var(--tw-gradient-position),
+    var(--tw-gradient-from) var(--tw-gradient-from-position),
+    var(--tw-gradient-to) var(--tw-gradient-to-position);
+}
+
+/* Background gradient (to right / to top) */
+.bg-gradient-to-r,
+.bg-gradient-to-t {
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+
+/* Gradient direction (to right) */
+.bg-gradient-to-r {
+  --tw-gradient-position: to right in oklab;
+}
+
+/* hide scrollbar but allow scrolling */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
